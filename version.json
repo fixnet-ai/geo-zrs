@@ -1,16 +1,16 @@
 {
   "v": 2,
-  "updated_at": "20261203",
-  "tag": "data-20261203",
+  "updated_at": "20261205",
+  "tag": "data-20261205",
   "files": {
     "geo-full.zrs.zip": {
-      "size": 4708792,
-      "sha256": "fa18291ca97f16c364a8bc936ba0ae14952f31373cea301e03eef78c08b50762",
-      "url": "https://github.com/fixnet-ai/geo-zrs/releases/download/data-20261203/geo-full.zrs.zip"
+      "size": 4708763,
+      "sha256": "e1ef0e885a28b11463a29c1919e984fb977ae2f2657a89b6c2f64c5e62a9ed77",
+      "url": "https://github.com/fixnet-ai/geo-zrs/releases/download/data-20261205/geo-full.zrs.zip"
     },
     "geo-full.zrs": {
-      "size": 15736623,
-      "sha256": "3efb61c44b191194e8a32b76c3af6b0d231720c6864eff16de82186161e839ec"
+      "size": 15737099,
+      "sha256": "f43fd077edc911431a4b8ffe1774f665d867d6f88b139b985d43a655f33e64aa"
     }
   }
 }
